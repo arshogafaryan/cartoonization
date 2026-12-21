@@ -1,0 +1,16 @@
+image,method,colours,flatness,line_pct,ssim,time_ms
+astronaut,original,1232,1.000,0.000,1.000,0.000
+astronaut,bilateral_adaptive,532,0.582,13.660,0.671,13.185
+astronaut,kmeans_canny,8,0.343,11.642,0.457,115.611
+astronaut,meanshift_dog,39,0.746,8.073,0.652,518.027
+astronaut,stylization,579,0.937,12.465,0.476,75.794
+coffee,original,571,1.000,0.000,1.000,0.000
+coffee,bilateral_adaptive,253,0.303,11.192,0.562,12.930
+coffee,kmeans_canny,8,0.225,8.273,0.504,95.131
+coffee,meanshift_dog,24,0.373,7.600,0.643,340.907
+coffee,stylization,378,0.699,8.491,0.441,73.999
+chelsea,original,472,1.000,0.000,1.000,0.000
+chelsea,bilateral_adaptive,227,0.378,12.197,0.533,7.988
+chelsea,kmeans_canny,8,0.385,4.394,0.586,50.049
+chelsea,meanshift_dog,19,0.537,5.166,0.653,252.905
+chelsea,stylization,272,0.864,3.811,0.442,44.755
